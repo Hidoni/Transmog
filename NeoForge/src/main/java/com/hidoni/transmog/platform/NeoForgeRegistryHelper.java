@@ -41,7 +41,7 @@ public class NeoForgeRegistryHelper implements IRegistryHelper {
 
                     @Override
                     public @Nullable ResourceKey<T> getResourceKey() {
-                        return registered.getKey();
+                        return registered.key();
                     }
 
                     @Override

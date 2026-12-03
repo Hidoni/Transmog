@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "transmog:void_fragment"
+        "recipes": "transmog:void_fragment"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -55,7 +55,7 @@ public class TransmogrificationTableBlockEntityRenderer implements BlockEntityRe
         poseStack.translate(0, 0.1F + Mth.sin(renderState.heightExtra * 0.1F) * 0.01F, 0);
         poseStack.scale(0.5F, 0.5F, 0.5F);
 
-        poseStack.mulPose(Axis.YP.rotation(-renderState.rotation));
+        poseStack.rotate(Axis.YP.rotation(-renderState.rotation));
 
         renderState.voidFragmentItemStack.submit(poseStack, nodeCollector, renderState.lightCoords, OverlayTexture.NO_OVERLAY, 0);
         poseStack.popPose();
